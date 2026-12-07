@@ -6,6 +6,7 @@ from playwright.sync_api import Page, expect
 from headshots import SEASON
 
 
+# TODO: sport, not species
 @pytest.mark.parametrize("species", ["URL", "URLW"])
 def test_url_is_valid(page: Page, genius: dict[str, str], species: str):
     if not genius[species]:

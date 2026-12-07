@@ -9,16 +9,15 @@
             "program": "headshots.py",
             "args": [
                 "${input:genius}",
-                "${input:wbb}",
-                "--recreate"
-            ],
-            "envFile": "${workspaceFolder}/${input:env}"
+                "--sport",
+                "${input:sport}",
+            ]
         },
         {
-            "name": "URL Helper",
+            "name": "_",
             "type": "debugpy",
             "request": "launch",
-            "program": "utils/url_helper.py"
+            "program": "_.py",
         }
     ],
     "inputs": [
@@ -1131,40 +1130,11 @@
         },
         {
             "type": "pickString",
-            "id": "wbb",
-            "description": "whether women's college basketball should be scraped from instead; euroleague has no women teams",
+            "id": "sport",
+            "description": "sport to scrape from",
             "options": [
-                {
-                    "label": "MBB",
-                    "value": ""
-                },
-                {
-                    "label": "WBB",
-                    "value": "--wbb"
-                }
-            ]
-        },
-        {
-            "type": "pickString",
-            "id": "env",
-            "description": "which environment file to use for GOOGLE_DRIVE_ID environment variable",
-            "options": [
-                {
-                    "label": "MBB",
-                    "value": ".env"
-                },
-                {
-                    "label": "WBB",
-                    "value": ".env.wbb"
-                },
-                {
-                    "label": "EuroLeague",
-                    "value": ".env.euro"
-                },
-                {
-                    "label": "Spanish League",
-                    "value": ".env.spanish"
-                }
+                "MBB",
+                "WBB"
             ]
         }
     ]

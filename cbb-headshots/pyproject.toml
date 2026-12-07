@@ -1,8 +1,7 @@
 [project]
 name = "cbb-headshots"
-version = "2026.6.15"
+version = "2026.12.7"
 dependencies = [
-    "google-api-python-client",
     "mediapipe",
     "numpy",
     "opencv-python",

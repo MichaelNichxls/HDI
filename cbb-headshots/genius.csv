@@ -141,7 +141,7 @@ Lehigh,Lehigh,LEH,LEHW,Patriot League,https://lehighsports.com/sports/mens-baske
 Liberty,Liberty,LIB,LIBW,CUSA,https://libertyflames.com/sports/mens-basketball/roster/{season_Yy},https://libertyflames.com/sports/womens-basketball/roster/{season_Yy}
 Lindenwood,Lindenwood,LNW,LNWW,Ohio Valley,https://lindenwoodlions.com/sports/mens-basketball/roster/{season_Yy},https://lindenwoodlions.com/sports/womens-basketball/roster/{season_Yy}
 Lipscomb,Lipscomb,LIP,LIPW,ASUN,https://lipscombsports.com/sports/mens-basketball/roster/{season_Yy},https://lipscombsports.com/sports/womens-basketball/roster/{season_Yy}
-Little Rock,Little Rock,LTR,LTRW,Ohio Valley,https://lrtrojans.com/sports/mens-basketball/roster/{season_Yy},https://lrtrojans.com/sports/womens-basketball/roster/{season_Yy}
+Little Rock,Little Rock,LTR,LTRW,Ohio Valley,https://lrtrojans.com/sports/mens-basketball/roster/season/{season_Yy},https://lrtrojans.com/sports/womens-basketball/roster/season/{season_Yy}
 LIU,LIU,LIU,LIUW,NEC,https://www.liuathletics.com/sports/mens-basketball/roster/{season_Yy},https://www.liuathletics.com/sports/womens-basketball/roster/{season_Yy}
 LMU (CA),Loyola Marymount,LMT,LMTW,WCC,https://lmulions.com/sports/mens-basketball/roster/{season_Yy},https://lmulions.com/sports/womens-basketball/roster/{season_Yy}
 Long Beach St.,Long Beach St.,LBS,LBSW,Big West,https://longbeachstate.com/sports/mens-basketball/roster/{season_Yy},https://longbeachstate.com/sports/womens-basketball/roster/{season_Yy}
@@ -151,7 +151,7 @@ Louisiana Tech,Louisiana Tech,LAT,LATW,CUSA,https://latechsports.com/sports/mens
 Louisville,Louisville,LOU,LOUW,ACC,https://gocards.com/sports/mens-basketball/roster/{season_Yy},https://gocards.com/sports/womens-basketball/roster/{season_Yy}
 Loyola Chicago,Loyola Chicago,LYC,LYCW,A10,https://loyolaramblers.com/sports/mens-basketball/roster/{season_Yy},https://loyolaramblers.com/sports/womens-basketball/roster/{season_Yy}
 Loyola Maryland,Loyola MD,LMD,LMDW,Patriot League,https://loyolagreyhounds.com/sports/mens-basketball/roster/{season_Yy},https://loyolagreyhounds.com/sports/womens-basketball/roster/{season_Yy}
-LSU,LSU,LSU,LSUW,SEC,https://lsusports.net/sports/mb/roster/season/{season_Yy},https://lsusports.net/sports/wb/roster/season/{season_Yy}
+LSU,LSU,LSU,LSUW,SEC,https://lsusports.net/sports/mb/roster/season/{season_Yy},https://lsusports.net/sports/wbball/roster/season/{season_Yy}
 Maine,Maine,MNE,MNEW,America East,https://goblackbears.com/sports/mens-basketball/roster/{season_Yy},https://goblackbears.com/sports/womens-basketball/roster/{season_Yy}
 Manhattan,Manhattan,MAN,MANW,MAAC,https://gojaspers.com/sports/mens-basketball/roster/{season_Yy},https://gojaspers.com/sports/womens-basketball/roster/{season_Yy}
 Marist,Marist,MRT,MRTW,MAAC,https://goredfoxes.com/sports/mens-basketball/roster/{season_Yy},https://goredfoxes.com/sports/womens-basketball/roster/{season_Yy}
@@ -209,7 +209,7 @@ Northern Colo.,Northern Colorado,NCU,NCUW,Big Sky,https://uncbears.com/sports/me
 Northern Ky.,Northern Kentucky,NKU,NKUW,Horizon League,https://nkunorse.com/sports/mens-basketball/roster/{season_Yy},https://nkunorse.com/sports/womens-basketball/roster/{season_Yy}
 Northwestern,Northwestern,NWN,NWNW,Big Ten,https://nusports.com/sports/mens-basketball/roster/{season_Yy},https://nusports.com/sports/womens-basketball/roster/{season_Yy}
 Northwestern St.,Northwestern St.,NWS,NWSW,Southland,https://nsudemons.com/sports/mens-basketball/roster/{season_Yy},https://nsudemons.com/sports/womens-basketball/roster/{season_Yy}
-Notre Dame,Notre Dame,NTD,NTDW,ACC,https://fightingirish.com/sports/mbball/roster/season/{season_yy},https://fightingirish.com/sports/wbball/roster/season/{season_yy}
+Notre Dame,Notre Dame,NTD,NTDW,ACC,https://fightingirish.com/sports/mbball/roster/season/{season_Yy},https://fightingirish.com/sports/wbball/roster/season/{season_Yy}
 Oakland,Oakland,OAK,OAKW,Horizon League,https://goldengrizzlies.com/sports/mens-basketball/roster/{season_Yy},https://goldengrizzlies.com/sports/womens-basketball/roster/{season_Yy}
 Ohio,Ohio,OHO,OHOW,MAC,https://ohiobobcats.com/sports/mbball/roster/{season_Yy},https://ohiobobcats.com/sports/wbball/roster/{season_Yy}
 Ohio St.,Ohio St.,OHS,OHSW,Big Ten,https://ohiostatebuckeyes.com/sports/mens-basketball/roster/{season_Yy},https://ohiostatebuckeyes.com/sports/womens-basketball/roster/{season_Yy}
@@ -363,7 +363,7 @@ Yale,Yale,YAL,YALW,Ivy League,https://yalebulldogs.com/sports/mens-basketball/ro
 Youngstown St.,Youngstown St.,YSU,YSUW,Horizon League,https://ysusports.com/sports/mens-basketball/roster/{season_Yy},https://ysusports.com/sports/womens-basketball/roster/{season_Yy}
 Mercyhurst,Mercyhurst,MCY,MCYW,NEC,https://hurstathletics.com/sports/mens-basketball/roster/{season_Yy},https://hurstathletics.com/sports/womens-basketball/roster/{season_Yy}
 West Ga.,West Georgia,WGA,WGAW,ASUN,https://uwgathletics.com/sports/mens-basketball/roster/{season_Yy},https://uwgathletics.com/sports/womens-basketball/roster/{season_Yy}
-Adams St.,,ADS,ADSW,,https://asugrizzlies.com/sports/mens-basketball/roster/{season_Yy},https://asugrizzlies.com/sports/womens-basketball/roster/{season_Yy}
+Adams St.,,ADS,ADSW,,https://asugrizzlies.com/sports/mens-basketball/roster/{season_Y},https://asugrizzlies.com/sports/womens-basketball/roster/{season_Y}
 Adelphi,,ADL,ADLW,,https://aupanthers.com/sports/mens-basketball/roster/{season_Yy},https://aupanthers.com/sports/womens-basketball/roster/{season_Yy}
 Alabama Huntsville,,UAH,UAHW,,https://uahchargers.com/sports/mens-basketball/roster/{season_Yy},https://uahchargers.com/sports/womens-basketball/roster/{season_Yy}
 Alas. Anchorage,,AAA,AAAW,,https://goseawolves.com/sports/mens-basketball/roster/{season_Yy},https://goseawolves.com/sports/womens-basketball/roster/{season_Yy}

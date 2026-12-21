@@ -14,17 +14,17 @@
             ]
         },
         {
-            "name": "_",
+            "name": "All",
             "type": "debugpy",
             "request": "launch",
-            "program": "_.py",
+            "program": "headshots_all.py",
         }
     ],
     "inputs": [
         {
             "type": "pickString",
             "id": "genius",
-            "description": "genius of college basketball team to scrape headshots from and crop",
+            "description": "Genius of college basketball team to scrape headshots from and crop",
             "options": [
                 "A&M-Corpus Christi",
                 "Abilene Christian",
@@ -1131,7 +1131,7 @@
         {
             "type": "pickString",
             "id": "sport",
-            "description": "sport to scrape from",
+            "description": "Sport to scrape headshots from",
             "options": [
                 "MBB",
                 "WBB"
